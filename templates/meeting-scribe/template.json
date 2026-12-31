@@ -8,7 +8,7 @@
   "avatar": "24-the-blue-boy.svg",
   "summary": "A meeting scribe. It joins your calls, hands out action items while the meeting runs and writes up the notes.",
   "highlights": [
-    "Joins your Google or Outlook calendar meetings, or asks first",
+    "Joins your calendar meetings or asks first (Outlook: only those starting within 10 minutes of a scheduled check)",
     "Posts decisions and action items to your team's group chat as each topic wraps up",
     "Writes up the notes when the meeting ends and posts them to the same chat",
     "Prepares you for a recurring meeting 30 minutes ahead, if you ask"
